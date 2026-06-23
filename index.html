@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abia State University | Excellence in Service</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Welcome to Abia State University (ABSU). Empowering thousands of students with world-class education and innovation since 1981.">
+    <meta name="keywords" content="ABSU, Abia State University, Computer Engineering, Education, Nigeria, University">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Auth Shield -->
+    <script src="auth.js"></script>
+    <style>
+        .hero-btn-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+        .hero-btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        .hero-btn-outline:hover {
+            background: white;
+            color: var(--primary);
+        }
+        .about-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image-box {
+            padding: 2rem;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .about-content-title {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+        .about-content-text {
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+        .about-list {
+            list-style: none;
+            margin-bottom: 2.5rem;
+        }
+        .about-list li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+        .about-list i {
+            color: var(--accent);
+            margin-right: 10px;
+        }
+
+        @media (max-width: 992px) {
+            .about-split { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body id="top">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Site Preloader -->
+    <div id="site-preloader">
+        <div class="preloader-logo">ABSU</div>
+        <div class="preloader-skeleton">
+            <!-- Hero skeleton -->
+            <div class="skeleton-profile-hero skeleton" style="max-width:900px;width:90%;margin-bottom:2.5rem;">
+                <div class="skeleton-title skeleton" style="margin:0 auto 1rem;"></div>
+                <div class="skeleton-text skeleton" style="width:80%;margin:0 auto 0.6rem"></div>
+                <div class="skeleton-text skeleton" style="width:60%;margin:0 auto 1.2rem"></div>
+                <div style="display:flex;gap:1rem;justify-content:center;">
+                    <div class="skeleton" style="height:42px;width:150px;border-radius:10px;"></div>
+                    <div class="skeleton" style="height:42px;width:150px;border-radius:10px;"></div>
+                </div>
+            </div>
+
+            <!-- Features skeleton -->
+            <div class="skeleton-features" style="display:flex;gap:1.2rem;max-width:900px;width:90%;justify-content:space-between;margin-bottom:1.5rem;">
+                <div class="skeleton-blog-card skeleton" style="flex:1;margin:0 0.6rem;padding:1.6rem;height:140px;"></div>
+                <div class="skeleton-blog-card skeleton" style="flex:1;margin:0 0.6rem;padding:1.6rem;height:140px;"></div>
+                <div class="skeleton-blog-card skeleton" style="flex:1;margin:0 0.6rem;padding:1.6rem;height:140px;"></div>
+            </div>
+
+            <!-- About split skeleton -->
+            <div class="skeleton-about" style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;max-width:900px;width:90%;">
+                <div class="skeleton-img skeleton" style="height:180px;border-radius:14px;"></div>
+                <div>
+                    <div class="skeleton-title skeleton" style="width:70%;height:28px;margin-bottom:1rem"></div>
+                    <div class="skeleton-text skeleton" style="width:100%"></div>
+                    <div class="skeleton-text skeleton" style="width:90%"></div>
+                    <div class="skeleton-text skeleton" style="width:60%"></div>
+                    <div style="margin-top:1rem;display:flex;gap:0.8rem;">
+                        <div class="skeleton" style="height:38px;width:120px;border-radius:8px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="preloader-tagline">Excellence in Service</div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav>
+        <nav>
+            <div class="logo">ABSU</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="chat.html">Chat</a></li>
+                <li><a href="calendar.html">Calendar</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <a href="portal.html" class="cta-btn">Portal Access</a>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="chat.html">Chat</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="portal.html">Portal</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Scroll Top Button -->
+    <button type="button" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Excellence In Service</h1>
+            <p>Welcome to Abia State University, where we nurture talent, foster innovation, and shape the leaders of tomorrow with academic excellence and character.</p>
+            <div class="hero-btn-group">
+                <a href="about.html" class="cta-btn hero-btn-outline" data-strength="0.2">Learn More</a>
+                <a href="admissions.html" class="cta-btn" data-strength="0.5">Join Us Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats/Features -->
+    <section class="features">
+        <h2 class="section-title">Why Choose ABSU?</h2>
+        <div class="features-grid">
+            <div class="feature-card glass-effect">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>World-Class Academics</h3>
+                <p>Recognized globally for our rigorous curriculum and distinguished faculty across 10 faculties.</p>
+            </div>
+            <div class="feature-card glass-effect">
+                <i class="fas fa-microchip"></i>
+                <h3>Cutting-Edge Labs</h3>
+                <p>Our Computer Engineering and Science labs are equipped with the latest technology for hands-on learning.</p>
+            </div>
+            <div class="feature-card glass-effect">
+                <i class="fas fa-users"></i>
+                <h3>Vibrant Alumni</h3>
+                <p>Join a network of over 50,000 successful graduates leading industries worldwide.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="academics-preview" data-cursor-color="#003366">
+        <div class="about-split">
+            <div class="glass-effect about-image-box">
+                <img id="campus-img" src="assets/campus-main.png" alt="ABSU Campus" class="responsive-img">
+            </div>
+            <div>
+                <h2 class="about-content-title">Pioneering Future Technologies</h2>
+                <p class="about-content-text">
+                    ABSU's Computer Engineering department is at the forefront of the digital revolution in Nigeria. We bridge the gap between theoretical knowledge and practical innovation.
+                </p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> Full NUC Accreditation</li>
+                    <li><i class="fas fa-check-circle"></i> State-of-the-Art Computing Center</li>
+                    <li><i class="fas fa-check-circle"></i> Industry Partnerships with Tech Giants</li>
+                </ul>
+                <a href="academics.html" class="cta-btn">View Departments</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3 class="footer-title">Abia State University</h3>
+                <p class="footer-desc">Founded 1981 — Excellence in teaching, research and public service.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="portal.html">Student Portal</a></li>
+                    <li><a href="calendar.html">Academic Calendar</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Uturu, Abia State, Nigeria</p>
+                <p><a href="mailto:info@absu.edu.ng">info@absu.edu.ng</a></p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Abia State University • <a href="privacy.html">Privacy</a> • <a href="terms.html">Terms</a></p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

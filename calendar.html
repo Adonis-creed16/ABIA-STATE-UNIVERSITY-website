@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Calendar | Abia State University</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .calendar-section {
+            padding: 10rem 10% 5rem;
+        }
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .event-card {
+            padding: 2.5rem;
+            position: relative;
+            overflow: hidden;
+            border-left: 4px solid var(--accent);
+            transition: var(--transition);
+        }
+        .event-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .event-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, transparent, rgba(255, 215, 0, 0.05));
+            border-radius: 0 0 0 100%;
+        }
+        .date-badge {
+            display: inline-block;
+            padding: 0.5rem 1.2rem;
+            background: var(--accent);
+            color: var(--primary);
+            font-weight: 700;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .current-month-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .header-info h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .header-info p {
+            opacity: 0.6;
+            font-size: 1.1rem;
+        }
+        .semester-indicator {
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+        .semester-label {
+            color: var(--accent);
+            margin-right: 5px;
+        }
+        .status-active {
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            color: #10b981;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .card-desc {
+            opacity: 0.7;
+            margin-top: 1rem;
+            line-height: 1.6;
+        }
+        .blue-border { border-left-color: #3b82f6; }
+        .red-border { border-left-color: #ef4444; }
+
+        @media (max-width: 768px) {
+            .header-info h1 { font-size: 2.5rem; }
+            .calendar-section { padding-top: 8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav class="glass-effect">
+            <div class="logo">ABSU</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="chat.html">Chat</a></li>
+                <li><a href="calendar.html">Calendar</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <a href="portal.html" class="cta-btn">Student Portal</a>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="chat.html">Chat</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="portal.html">Portal</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Scroll Top Button -->
+    <button type="button" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <section class="calendar-section">
+        <div class="current-month-header">
+            <div class="header-info">
+                <h1>Academic Calendar</h1>
+                <p>2025/2026 Academic Session Schedule</p>
+            </div>
+            <div class="glass-effect semester-indicator">
+                <span class="semester-label">Current Semester:</span> First Semester
+            </div>
+        </div>
+
+        <div class="calendar-grid">
+            <!-- Registration -->
+            <div class="event-card glass-effect">
+                <div class="date-badge">Oct 15 - Nov 15</div>
+                <h3>Course Registration</h3>
+                <p class="card-desc">Regular registration for both fresh and returning students for the 2025/2026 session.</p>
+                <div class="status-active">
+                    <i class="fas fa-circle"></i> Active
+                </div>
+            </div>
+
+            <!-- Lectures -->
+            <div class="event-card glass-effect">
+                <div class="date-badge">Oct 20</div>
+                <h3>Lectures Begin</h3>
+                <p class="card-desc">Official commencement of lectures across all faculties and departments for the new session.</p>
+                <div class="status-active">
+                    <i class="fas fa-circle"></i> Ongoing
+                </div>
+            </div>
+
+            <!-- Matriculation -->
+            <div class="event-card glass-effect blue-border">
+                <div class="date-badge">Dec 12</div>
+                <h3>Matriculation Ceremony</h3>
+                <p class="card-desc">Grand induction ceremony for the 2025/2026 incoming freshmen class at the main University Arena.</p>
+            </div>
+
+            <!-- Mid Semester -->
+            <div class="event-card glass-effect">
+                <div class="date-badge">Jan 10 - Jan 15</div>
+                <h3>Mid-Semester Break</h3>
+                <p class="card-desc">Short academic break for students to finalize assignments and prepare for upcoming assessments.</p>
+            </div>
+
+            <!-- Examination -->
+            <div class="event-card glass-effect red-border">
+                <div class="date-badge">Feb 20 - Mar 15</div>
+                <h3>First Semester Examinations</h3>
+                <p class="card-desc">Comprehensive final assessments for the first semester. ID cards and registration slips are strictly required.</p>
+            </div>
+
+            <!-- Semester End -->
+            <div class="event-card glass-effect">
+                <div class="date-badge">Mar 20</div>
+                <h3>Semester Break Begins</h3>
+                <p class="card-desc">Official end of the first semester including final result processing and administrative break.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3 class="footer-title">Abia State University</h3>
+                <p class="footer-desc">Founded 1981 — Excellence in teaching, research and public service.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="calendar.html">Academic Calendar</a></li>
+                    <li><a href="portal.html">Student Portal</a></li>
+                    <li><a href="admin.html">Admin Dashboard</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Uturu, Abia State, Nigeria</p>
+                <p><a href="mailto:info@absu.edu.ng">info@absu.edu.ng</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Abia State University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

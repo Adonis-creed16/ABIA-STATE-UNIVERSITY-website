@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About ABSU | Our Rich History &amp; Mission</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Auth Shield -->
+    <script src="auth.js"></script>
+    <style>
+        .about-hero {
+            padding: 12rem 10% 6rem;
+            text-align: center;
+        }
+
+        .history-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 4rem;
+            align-items: center;
+        }
+
+        .stat-banner {
+            display: flex;
+            justify-content: space-around;
+            padding: 3rem;
+            margin-top: 4rem;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .stat-item { text-align: center; }
+        .stat-num { font-size: 2.5rem; font-weight: 800; color: var(--accent); }
+        .stat-label { opacity: 0.6; font-size: 0.9rem; margin-top: 0.5rem; }
+
+        @media (max-width: 992px) {
+            .history-grid { grid-template-columns: 1fr; text-align: center; }
+        }
+    </style>
+</head>
+<body id="top">
+    <!-- Site Preloader -->
+    <div id="site-preloader">
+        <div class="preloader-logo">ABSU</div>
+        <div class="preloader-content">
+            <div class="preloader-bar"></div>
+        </div>
+        <div class="preloader-tagline">Excellence in Service</div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav class="glass-effect">
+            <div class="logo">ABSU</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="chat.html">Chat</a></li>
+                <li><a href="calendar.html">Calendar</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <a href="portal.html" class="cta-btn">Portal Access</a>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+    </div>
+
+        <div class="glass-effect stat-banner">
+            <div class="stat-item">
+                <div class="stat-num">10+</div>
+                <div class="stat-label">Faculties</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">50k+</div>
+                <div class="stat-label">Alumni</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">200+</div>
+                <div class="stat-label">Programs</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">1st</div>
+                <div class="stat-label">In Abia State</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3 class="footer-title">Abia State University</h3>
+                <p class="footer-desc">Founded 1981 — Excellence in teaching, research and public service.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="portal.html">Student Portal</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Uturu, Abia State, Nigeria</p>
+                <p><a href="mailto:info@absu.edu.ng">info@absu.edu.ng</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Abia State University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
